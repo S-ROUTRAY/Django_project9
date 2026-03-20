@@ -1,0 +1,25 @@
+img.card{
+    height: 25rex;
+    width: 75rex;
+}
+h6#tag{
+    background-color:red;
+    color: white;
+    font-size: small;
+}
+body{
+    background-color: lightseagreen;
+}
+h1#tag{
+    color:darkblue;
+}
+div.tab{
+    background-color: #fff;
+    
+}
+
+table#time, tr,td{
+    border: 2px solid black;
+
+
+}
